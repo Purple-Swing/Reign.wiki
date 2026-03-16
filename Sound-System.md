@@ -3,7 +3,7 @@ Reign's sound system is simple, yet expansive. It is programmed in a way that ma
 <hr> 
 
 ### Sound Groups
-The **Sound System** in the Reign prefab contains the **SoundGroup_Sounds** variable that requires a type of **SoundGroup **to work.
+The **Sound System** in the Reign prefab contains the **SoundGroup_Sounds** variable that requires a type of **SoundGroup** to work.
 **SoundGroups** contain a list of Sounds, which are made of **names (strings) and clips (AudioClips)**.
 
 By adding a new sound to a **SoundGroup** — clicking the plus icon on the List_Sounds in the SoundGroup — you can **add a name and clip**.
