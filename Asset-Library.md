@@ -16,4 +16,4 @@ public class CursorAssetLibrary : AssetLibrary<CursorSetting> {}
 <hr>
 
 ### Using Asset Libraries
-To get an asset from an Asset Library, add a reference to an instance of an AssetLibrary and call [Reference].GetAsset([Key name in Asset Library])
+To get an asset from an **Asset Library**, add a **reference** to an **instance of an AssetLibrary** and call **[Reference].GetAsset([Key name in Asset Library])** which will return the asset with type T.
