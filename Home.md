@@ -15,3 +15,10 @@ To install Reign:
 - Read the Reign.txt which will contain the Unity version to install
 - Create a new Unity project with said version
 - When the project is done loading, drag the contents of the extracted folder into the Unity project folder (the folder with the project solution)
+
+<hr>
+
+### Code Standards
+Non-constant variables (including static) must be in pascal case apart from the type name prefix which is in the same case as its type, followed by an underscore.
+Constant variables follow this rule but instead the variable name must be uppercase.
+Parameters and variables created in loops must be in uppercase, and do not apply to the prefix rule.
