@@ -22,3 +22,13 @@ To install Reign:
 Non-constant variables (including static) must be in pascal case apart from the type name prefix which is in the same case as its type, followed by an underscore.
 Constant variables follow this rule but instead the variable name must be uppercase.
 Parameters and variables created in loops must be in uppercase, and do not apply to the prefix rule.
+
+<hr>
+
+### GitHub
+The Reign GitHub works so that when we need to create a new release, we ``git merge --squash development`` onto ``main``, and name it using the next-most version depending on what the update changed, every update to the ``main`` branch gives a new release which contains a changelog and binaries for said update.
+
+<hr>
+
+### Source Code
+The source code of Reign is distributed with no copyleft (you do not need to share the modified source code) using the **Apache License 2.0** which permits commercial use and modification without paying royalties as long as a copy of the LICENSE file remains, and you keep the same copyright, trademark and patent notices (e.g. **Reign is intellectual property of ©Tureen Creative Media**)
