@@ -12,4 +12,4 @@ However when data is loaded, the encrypted cipher is decrypted from bytes to a l
 
 <hr>
 
-Data loads when the **OriginSystem** invokes **Action_OnAwake**, and saves when the **OriginSystem** invokes **Action_OnGameQuit**.
+Data loads when the EventBus publishes an OnAwakeEvent, and saves when the EventBus publishes an OnHangApplication event.
