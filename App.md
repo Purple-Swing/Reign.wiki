@@ -4,8 +4,6 @@ The App script uses the **AppData** scriptable object to determine settings for 
 
 The App script contains the **IDataHandler** interface so that when save data is loaded, the screen resolution is set based upon the **DATA.ScreenResolution_Resolution** that is passed in as a parameter.
 
-It also harbours the Action_HangApplication which invokes when **HangApplication()** is called.
-
 <hr>
 
 ### App Data
