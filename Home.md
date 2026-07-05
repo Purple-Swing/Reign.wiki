@@ -14,7 +14,7 @@ Every list element that is not a link is a topic that has not been finished.
 
 > **SECTION 1 - INSTALLATION**
 - [1.1 - Installation](https://github.com/Purple-Swing/Reign/wiki/1.1-%E2%80%90-Installation)
-- [1.2 - Design]()
+- [1.2 - Design](https://github.com/Purple-Swing/Reign/wiki/1.2-%E2%80%90-Design)
 
 > **SECTION 2 - SYSTEMS**
 - [2.1 - Systems]()
