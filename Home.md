@@ -1,3 +1,48 @@
 <h1 align="center">Reign Documentation</h1>
 
-Welcome to the Reign Documentation, currently we are moving the documentation of Reign from the source code towards this GitHub Wiki.
+Welcome to the Reign Documentation, currently we in the process of moving the documentation of Reign from the source code towards this GitHub Wiki.
+
+---
+
+#### Table of Contents
+
+Every list element that is not a link is a topic that has not been finished.
+
+> **SECTION 0 - INTRO**
+- [0.1 - Introduction and Licensing]()
+- [0.2 - Planned Features]()
+
+> **SECTION 1 - INSTALLATION**
+- [1.1 - Installation]()
+- [1.2 - Design]()
+
+> **SECTION 2 - SYSTEMS**
+- [2.1 - Systems]()
+- [2.2 - Audio System]()
+- [2.3 - Input System]()
+- [2.4 - Save System]()
+- [2.5 - Discord System]()
+- [2.6 - Scene Load System]()
+- [2.7 - Display System]()
+- [2.8 - Pool System]()
+- [2.9 - Mixer System]()
+- [2.10 - UI System]()
+
+> **SECTION 3 - GENERIC SCRIPTS**
+- 3.1 - Game Certificates
+- 3.2 - Splash Screen
+- 3.3 - Singletons
+- 3.4 - Reign Utility
+- 3.5 - IDataHandler
+- 3.6 - Asset Library
+- 3.7 - UI Managers & UI Elements
+
+> **SECTION 4 - USAGE + TUTORIALS**
+- 4.1 - How to Audio Pool
+- 4.2 - How to Object Pool
+- 4.3 - App Flow
+- 4.4 - Creating New Inputs
+- 4.5 - Setting Up Discord Rich Presence
+- 4.6 - Using Asset Libraries Efficiently
+- 4.7 - Utilizing the Event and Query Bus
+<br>
