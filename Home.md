@@ -10,7 +10,7 @@ Every list element that is not a link is a topic that has not been finished.
 
 > **SECTION 0 - INTRO**
 - [0.1 - Introduction and Licensing](https://github.com/Purple-Swing/Reign/wiki/0.1-%E2%80%90-Introduction-and-Licensing)
-- [0.2 - Planned Features]()
+- [0.2 - Planned Features](https://github.com/Purple-Swing/Reign/wiki/0.2-%E2%80%90-Planned-Features)
 
 > **SECTION 1 - INSTALLATION**
 - [1.1 - Installation]()
