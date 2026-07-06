@@ -1,6 +1,6 @@
 <h1 align="center">Reign Documentation</h1>
 
-Welcome to the Reign Documentation, currently we in the process of moving the documentation of Reign from the source code towards this GitHub Wiki.
+Welcome to the Reign Documentation, here lies an explanation for every feature in Reign.
 
 ---
 
