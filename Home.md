@@ -17,16 +17,16 @@ Every list element that is not a link is a topic that has not been finished.
 - [1.2 - Design](https://github.com/Purple-Swing/Reign/wiki/1.2-%E2%80%90-Design)
 
 > **SECTION 2 - SYSTEMS**
-- [2.1 - Systems]()
-- [2.2 - Audio System]()
-- [2.3 - Input System]()
-- [2.4 - Save System]()
-- [2.5 - Discord System]()
-- [2.6 - Scene Load System]()
-- [2.7 - Display System]()
-- [2.8 - Pool System]()
-- [2.9 - Mixer System]()
-- [2.10 - UI System]()
+- [2.1 - Systems](https://github.com/Purple-Swing/Reign/wiki/2.1-%E2%80%90-Systems)
+- [2.2 - Audio System](https://github.com/Purple-Swing/Reign/wiki/2.2-%E2%80%90-Audio-System)
+- [2.3 - Input System](https://github.com/Purple-Swing/Reign/wiki/2.3-%E2%80%90-Input-System)
+- [2.4 - Save System](https://github.com/Purple-Swing/Reign/wiki/2.4-%E2%80%90-Save-System)
+- [2.5 - Discord System](https://github.com/Purple-Swing/Reign/wiki/2.5-%E2%80%90-Discord-System)
+- [2.6 - Scene Load System](https://github.com/Purple-Swing/Reign/wiki/2.6-%E2%80%90-Scene-Load-System)
+- [2.7 - Display System](https://github.com/Purple-Swing/Reign/wiki/2.7-%E2%80%90-Display-System)
+- [2.8 - Pool System](https://github.com/Purple-Swing/Reign/wiki/2.8-%E2%80%90-Pool-System)
+- [2.9 - Mixer System](https://github.com/Purple-Swing/Reign/wiki/2.9-%E2%80%90-Mixer-System)
+- [2.10 - UI System](https://github.com/Purple-Swing/Reign/wiki/2.10-%E2%80%90-UI-System)
 
 > **SECTION 3 - GENERIC SCRIPTS**
 - 3.1 - Game Certificates
