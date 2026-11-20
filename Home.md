@@ -1,3 +1,19 @@
-<h1 align="center">Reign Documentation</h1>
+<h1 align="center">Reign</h1>
 
-Reign's documentation will be developed soon!
+Reign is a development toolkit for Unity created by Purple Swing. It aids with input management, save data, audio management, object pooling and much more.
+
+***
+
+### Table of Contents
+* [Installation](https://github.com/Purple-Swing/Reign/blob/main/Docs/INSTALLATION.md)
+* Personalising Your Project
+* Input Management
+* Save Management
+* Audio Management
+* Object Pooling
+* Scene Transitioning
+* Scripted Overlay
+* Asset Libraries
+* Discord Rich Presence
+* State Machines
+* Utilities
