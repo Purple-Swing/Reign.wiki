@@ -6,7 +6,7 @@ Reign is a development toolkit for Unity created by Purple Swing. It aids with i
 
 ### Table of Contents
 * [Installation](https://github.com/Purple-Swing/Reign/blob/main/Docs/INSTALLATION.md)
-* Personalising Your Project
+* [Personalising Your Project](https://github.com/Purple-Swing/Reign/wiki/Personalising-Your-Project)
 * Input Management
 * Save Management
 * Audio Management
